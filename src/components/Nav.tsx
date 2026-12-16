@@ -4,9 +4,9 @@ import { useEffect, useState } from "react";
 import { site } from "@/lib/site";
 
 const links = [
+  ["Trainers", "#trainers"],
   ["Programs", "#programs"],
   ["3D Zone", "#explore"],
-  ["Trainers", "#trainers"],
   ["Pricing", "#pricing"],
   ["BMI", "#bmi"],
   ["Contact", "#contact"],

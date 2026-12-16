@@ -35,6 +35,7 @@ export default function Home() {
       <SmoothScroll />
       <Nav />
       <Hero />
+      <Team />
       <Marquee />
 
       {/* Programs */}
@@ -88,8 +89,6 @@ export default function Home() {
           <p className="reveal mt-5 max-w-md text-white/70">Air-conditioned, open 5 AM to 11 PM, with steam room, lockers and a protein bar.</p>
         </div>
       </section>
-
-      <Team />
 
       {/* Pricing */}
       <section id="pricing" className="relative border-y border-line bg-panel py-24 md:py-32">
